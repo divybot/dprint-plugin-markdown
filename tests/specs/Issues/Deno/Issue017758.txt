@@ -1,0 +1,17 @@
+!! should keep blank lines between paragraphs of a list item in a block quote !!
+> 1. First paragraph.
+>
+>    Second paragraph.
+
+[expect]
+> 1. First paragraph.
+>
+>    Second paragraph.
+
+!! should still merge soft wrapped lines without a blank line in a block quote list !!
+> 1. First paragraph
+>    still first paragraph.
+
+[expect]
+> 1. First paragraph
+>    still first paragraph.
